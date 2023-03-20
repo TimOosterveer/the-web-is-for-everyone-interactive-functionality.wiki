@@ -1,0 +1,20 @@
+### 20-03-2022
+
+Tijdens deze sprint gaat het over progressive enhancement, het gaat erom dat wij een website maken die in elke browser werkt. Voordat ik ben begonnen met de leertaak heb ik deze eerst goed doorgenomen en gelezen.
+
+Ik ben begonnen met het clone van de nieuwe repo en om alles te installeren in vs code, ik ben vanaf scratch begonnen om alles opnieuw te installeren. Dit heb ik gedaan doormiddel van ``npm init`` ``npm install ejs express``. 
+
+Er was alleen een error toen ik in ``npm start`` probeerde, dit kwam omdat ik module moest toevoegen in de pakkage.json:
+
+```js
+{
+  "name": "the-web-is-for-everyone-interactive-functionality",
+  "version": "1.0.0",
+  "description": "Dashboard",
+  "main": "index.js",
+  "type": "module",
+  "directories": {
+    "doc": "docs"
+  },
+```
+Nadat ik deze had toegevoegd werkte het naar behoren.
