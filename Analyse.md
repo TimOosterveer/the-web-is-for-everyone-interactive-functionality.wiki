@@ -18,3 +18,11 @@ Er was alleen een error toen ik in ``npm start`` probeerde, dit kwam omdat ik mo
   },
 ```
 Nadat ik deze had toegevoegd werkte het naar behoren.
+
+***
+
+Tijdens deze sprint focus ik mij op deze backlog item:
+
+> <img width="325" alt="Scherm­afbeelding 2023-03-23 om 16 09 43" src="https://user-images.githubusercontent.com/62908209/227247589-cf61a611-ddda-4167-bd97-df3888e2ed34.png">
+
+
