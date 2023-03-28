@@ -50,7 +50,7 @@ Daarnaast zijn alle spelers nu overzichtelijk naast elkaar en de kaartjes zijn k
 
 Tijdens het bouwen ben ik tegen verschillende dingen aangelopen, een voorbeeld. Voor ultitv hadden wij nog geen rest api daarom werkte wij met json files die gehost waren op github. 
 
-Het werkt eigenlijk hetzelfde als de rest api, maar omdat nu de rest api beschikbaar is moeten we dit met elkaar combineren. Dit ging gepaard met veel errors.
+Het werkt eigenlijk hetzelfde als de rest api, maar omdat nu de rest api beschikbaar is moeten we dit met elkaar combineren. Dit ging gepaard met wat errors.
 
 Dit stukje gaat over posten.
 
@@ -77,4 +77,5 @@ app.post("/form", (request, response) => {
 });
 ```
 
+Het laatste stukje verwijst naar mijn home page (index.ejs) zonder de redirect kan de pagina niet de data ophalen wat nodig is om de het formulier te zien. Dit probleem heb ik nog niet verholpen. Wat er nu gebeurd is dat, na het verzenden van het formulier je automatisch terug wordt gestuurd naar de home pagina. 
 
