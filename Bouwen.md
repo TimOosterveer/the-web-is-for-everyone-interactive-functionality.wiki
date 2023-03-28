@@ -47,3 +47,34 @@ Daarnaast zijn alle spelers nu overzichtelijk naast elkaar en de kaartjes zijn k
 ``` 
 
 ***
+
+Tijdens het bouwen ben ik tegen verschillende dingen aangelopen, een voorbeeld. Voor ultitv hadden wij nog geen rest api daarom werkte wij met json files die gehost waren op github. 
+
+Het werkt eigenlijk hetzelfde als de rest api, maar omdat nu de rest api beschikbaar is moeten we dit met elkaar combineren. Dit ging gepaard met veel errors.
+
+Dit stukje gaat over posten.
+
+```js
+app.post("/form", (request, response) => {
+  request.body.answers = [
+    {
+      content: request.body.content,
+      questionId: request.body.question,
+    },
+  ];
+
+  postJson(postUrl, request.body).then((data) => {
+    let newPlayer = { ...request.body };
+
+    if (data.success) {
+      response.redirect("/?memberPosted=true");
+    } else {
+      const errormessage = `${data.message}: Mogelijk komt dit door de slug die al bestaat.`;
+      const newplayer = { error: errormessage, values: newPlayer };
+    }
+    response.redirect("/");
+  });
+});
+```
+
+
