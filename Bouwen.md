@@ -79,3 +79,14 @@ app.post("/form", (request, response) => {
 
 Het laatste stukje verwijst naar mijn home page (index.ejs) zonder de redirect kan de pagina niet de data ophalen wat nodig is om de het formulier te zien. Dit probleem heb ik nog niet verholpen. Wat er nu gebeurd is dat, na het verzenden van het formulier je automatisch terug wordt gestuurd naar de home pagina. 
 
+
+***
+
+
+Tijdens het posten wil ik eigenlijk dat de pagina ververst wordt als er nieuwe data beschikbaar is, ik kwam tot de conclusie dat ik niet eenvoudig is en moet hier veel tijd aan besteden.
+
+Nu heb ik een andere oplossing, deze functie ververst de hele pagina om de zoveel seconden. Het is iets maar nog niet wat het moet zijn.
+
+```js 
+setTimeout("window.location.reload();", 10000);
+```
