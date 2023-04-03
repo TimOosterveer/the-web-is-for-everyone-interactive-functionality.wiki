@@ -1,4 +1,4 @@
-### 20-03-2023
+
 
 Ik ben begonnen met het een her design, dit doe ik omdat ik feedback heb gekregen van Milan (UltiTv). Deze feedback wil ik graag verwerken en daardoor de website verbeteren. 
 
