@@ -10,3 +10,14 @@ Ik heb een globale schets gemaakt van het nieuwe design, het lijkt op het oude d
 
 > <img width="40%" alt="Scherm­afbeelding 2023-03-27 om 11 36 28" src="https://user-images.githubusercontent.com/62908209/227903671-cf411236-f98c-4b3a-9971-54d327cac2b5.png">
 
+
+***
+
+In de 3e week van de sprint moeten wij een deeltaak doen, wij moesten een control flow maken en een side map. Omdat ik niet veel pagina's heb is het niet heel uitgebreid. Dit komt omdat het eigenlijk een one pager is. 
+
+<img width="50%" alt="Scherm­afbeelding 2023-04-03 om 11 26 54" src="https://user-images.githubusercontent.com/62908209/229469725-566719e6-a33a-4270-9d23-13697c6467a0.png">
+
+<img width="50%" alt="Scherm­afbeelding 2023-04-03 om 11 26 11" src="https://user-images.githubusercontent.com/62908209/229469587-b84eb806-762a-47aa-838a-db79240c0811.png">
+
+
+
