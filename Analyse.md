@@ -1,5 +1,3 @@
-### 20-03-2022
-
 Tijdens deze sprint gaat het over progressive enhancement, het gaat erom dat wij een website maken die in elke browser werkt. Voordat ik ben begonnen met de leertaak heb ik deze eerst goed doorgenomen en gelezen.
 
 Ik ben begonnen met het clone van de nieuwe repo en om alles te installeren in vs code, ik ben vanaf scratch begonnen om alles opnieuw te installeren. Dit heb ik gedaan doormiddel van ``npm init`` ``npm install ejs express``. 
