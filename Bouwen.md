@@ -81,7 +81,6 @@ Het laatste stukje verwijst naar mijn home page (index.ejs) zonder de redirect k
 
 ***
 
-
 Tijdens het posten wil ik eigenlijk dat de pagina ververst wordt als er nieuwe data beschikbaar is, ik kwam tot de conclusie dat ik niet eenvoudig is en moet hier veel tijd aan besteden.
 
 Nu heb ik een andere oplossing, deze functie ververst de hele pagina om de zoveel seconden. Het is iets maar nog niet wat het moet zijn.
