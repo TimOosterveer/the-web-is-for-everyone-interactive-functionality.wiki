@@ -21,5 +21,13 @@ In de 3e week van de sprint moeten wij een deeltaak doen, wij moesten een contro
 
 
 
+### Progressive Enhancement.
 
+Ik ben begonnen met het maken van een aparte pagina waar ik de post kan doen, ik ben begonnen met een kale html form om te zorgen dat dit werkt. Dit kan je hier zien: https://pink-quaint-salamander.cyclic.app/newPlayer.
+
+Ik heb een plan geschreven om code af te handelen met javascript, ik ben hier alleen niet aan te gekomen om te coderen.
+
+> <img width="50%" alt="Scherm­afbeelding 2023-04-05 om 10 33 28" src="https://user-images.githubusercontent.com/62908209/230027598-8f7d49cf-a6ea-401d-988d-e22b8929b1ce.png">
+
+***
 
