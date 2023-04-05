@@ -1,4 +1,3 @@
-### 21-03-2023
 
 Heb besloten dat ik opnieuw begin met de website, dit om mezelf aan te leren hoe ik zelfstandig een project op kan zetten in nodeje. En omdat er stukken code anders kan op een andere manier, daarbij heb ik een paar issues die ik gelijk mee kan pakken. 
 
