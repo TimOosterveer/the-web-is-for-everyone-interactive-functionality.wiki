@@ -29,6 +29,11 @@ Tijdens deze sprint focus ik mij op deze backlog item:
 
 ### Feedback UltiTv
 
+Presentatie:
+
+![IMG_1952](https://user-images.githubusercontent.com/62908209/230362577-8c88975e-3e05-44a7-851f-aa4020862ce8.jpeg)
+
+
 Feedback
 
 - Dark text on hold
