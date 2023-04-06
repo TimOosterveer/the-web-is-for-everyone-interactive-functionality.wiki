@@ -24,3 +24,31 @@ Tijdens deze sprint focus ik mij op deze backlog item:
 > <img width="325" alt="Scherm­afbeelding 2023-03-23 om 16 09 43" src="https://user-images.githubusercontent.com/62908209/227247589-cf61a611-ddda-4167-bd97-df3888e2ed34.png">
 
 
+***
+
+
+### Feedback UltiTv
+
+Feedback
+
+- Dark text on hold
+- Ligt text on brake 
+- Lowercase O/D
+- Automatically sizes cards with amount players, button for this!?
+- Information in the same middle div
+- Score line same level pass/turn/od 
+- 25 players without scrolling 
+- Top 3 players shortcut button stats
+- Frist name to see man/woman
+- Element next to each other to fit everything without scrolling
+- Last name bigger than first name 
+- Popup met speler info in the same 
+
+
+
+
+
+- Header toevoeging 
+- Hold en brake toevoegen 
+- Score, assist, 
+- Jerseynumber on the left in the box 
