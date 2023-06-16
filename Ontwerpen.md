@@ -15,7 +15,12 @@ Ik heb een globale schets gemaakt van het nieuwe design, het lijkt op het oude d
 
 ## Control flow & Side map
 
-In de 3e week van de sprint moeten wij een deeltaak doen, wij moesten een control flow maken en een side map. Omdat ik niet veel pagina's heb is het niet heel uitgebreid. Dit komt omdat het eigenlijk een one pager is. 
+Voor deze opdracht waren eigenlijk alleen het analyseren en het ontwerpen van de DLC van toepassing. We hebben een workshop over hoe we deze control-flow konden maken door een voorbeeld van Joost. Na de workshop ben ik zelf aan de slag gegaan en heb de presentatie gebruikt als voorbeeld.
+
+Voor het ontwerpen ging het vooral om het schetsen, de hele opdracht bestond uit het schetsen van de Sitemap & de Control-Flow dit ging goed. Ik ben begonnen met het maken van de Sitemap, en vervolgens door naar de wat uitgebreidere Control-Flow ik heb voor mijn website maar 2 pagina's waardoor ik dus niet al te ingewikkelde tekeningen moest maken.
+
+Hier zijn de foto's van de Sitemap & de Control-Flow:
+
 
 <img width="50%" alt="Scherm­afbeelding 2023-04-03 om 11 26 54" src="https://user-images.githubusercontent.com/62908209/229469725-566719e6-a33a-4270-9d23-13697c6467a0.png">
 
